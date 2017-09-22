@@ -29,6 +29,9 @@ For software to be considered quality, it needs to be:
 * Maintainability
 * Portability
 
+References: 
+
+[Image](www.itexchangeweb.com)
 <br>
 <br>
 <br>
@@ -135,6 +138,8 @@ Functional testing is more effective when the test conditions are created direct
 References:
 
 [http://softwaretestingfundamentals.com/functional-testing/](http://softwaretestingfundamentals.com/functional-testing/)
+
+[Image](www.testree.com)
 <br>
 <br>
 <br>
