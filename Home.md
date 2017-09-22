@@ -11,8 +11,13 @@ ___
 
 ## Chapter 1: Articulate the concept of quality in software <a id="chapter-1"></a>
 ![](http://www.itexchangeweb.com/blog/wp-content/uploads/2015/08/QC-vs-QA-01_1254x559_acf_cropped.jpg)
-## What is quality and what does it mean to you?
+### What is quality and what does it mean to you?
+The meaning on quality differs from person to person. The exact definition is a very hard one to say.
 >“Quality is an unusually slippery concept, easy to visualize and yet exasperatingly difficult to define “ (David Garvin, 1988)
+Although it is hard to put an exact definition on what quality means, there is an official meaning:
+>"Quality is the totality of features and characteristics of
+a product or service that bear on its ability to satisfy
+stated or implied needs" (The official definition of quality as given by ISO 8402/ISO 9000)
 
 ## Chapter 2: Manage the software defect process <a id="chapter-2"></a>
 ## Chapter 3: Devise and implement unit tests <a id="chapter-3"></a>
