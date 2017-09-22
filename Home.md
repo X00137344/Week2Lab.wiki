@@ -54,7 +54,7 @@ When creating any software, bugs and problems will be found no matter how good o
 
 ## Chapter 5: Utilize tools to automate the source code management process <a id="chapter-5"></a>
 
-<img src="https://www.aha.io/assets/github.7433692cabbfa132f34adb034e7909fa.png" height="400px" align="right">
+<img src="https://www.aha.io/assets/github.7433692cabbfa132f34adb034e7909fa.png" height="200px" width="auto" align="right">
 Managing source code is so important. One of the ways to do this is to use GitHub. Github allows for multiple people to upload their version of the code to one place. All the code is then reviewed and can be combined into one large file. This allows people to work at the same time and also to work from anywhere with an internet connection.
 <br>
 <br>
