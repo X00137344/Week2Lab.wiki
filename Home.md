@@ -9,7 +9,7 @@
 [Chapter 7: Implement project management methods](#chapter-7)
 ___
 
-## Chapter 1: Articulate the concept of quality in software <a id="chapter-1")></a>
+## Chapter 1: Articulate the concept of quality in software <a id="chapter-1"></a>
 
 
 
