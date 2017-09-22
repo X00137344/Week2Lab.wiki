@@ -10,6 +10,7 @@
 ___
 
 ### Chapter 1: Articulate the concept of quality in software <a id="chapter-1"></a>
+>“Quality is an unusually slippery concept, easy to visualize and yet exasperatingly difficult to define “ (David Garvin, 1988)
 
 ### Chapter 2: Manage the software defect process <a id="chapter-2"></a>
 ### Chapter 3: Devise and implement unit tests <a id="chapter-3"></a>
