@@ -29,11 +29,16 @@ For software to be considered quality, it needs to be:
 * Maintainability
 * Portability
 
+<br>
+<br>
+<br>
+<br>
+
 ## Chapter 2: Manage the software defect process <a id="chapter-2"></a>
 When creating any software, bugs and problems will be found no matter how good of a programmer you are. The process of fixing them is one that is important. It is important because it need to be fixed efficiently and quickly. 
 ![](https://maheshm23.files.wordpress.com/2013/04/defect-management-process.jpg)
 ## Chapter 3: Devise and implement unit tests <a id="chapter-3"></a>
-<img src="http://www.vitoshacademy.com/wp-content/uploads/2016/05/UnitTests.jpg" height="200px" align="left">.
+<img src="http://www.vitoshacademy.com/wp-content/uploads/2016/05/UnitTests.jpg" height="200px" align="left">
 <p style="align:right">These tests seem to be the best, but I know nothing about them. I'm just some random guy talking about something I don't know about. I hope you can belive me in what I am talking about because I'm totally bluffing. </p>
 
 
@@ -59,6 +64,9 @@ When creating any software, bugs and problems will be found no matter how good o
 <br>
 
 ## Chapter 7: Implement project management methods <a id="chapter-7"></a>
+<img src="http://www.bestitdeal.com/images/project-management.jpg" height="300px" width="auto" align="right">
+
+Project management methods... What can I say about them? Well they are very important. There is many different ways to manage a project. One of them is to shout at the other people who are doing the work, the other is to **buy them pizza**
 
 <br>
 <br>
