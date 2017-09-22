@@ -10,7 +10,7 @@
 ___
 
 ## Chapter 1: Articulate the concept of quality in software <a id="chapter-1"></a>
-![](http://www.itexchangeweb.com/blog/wp-content/uploads/2015/08/QC-vs-QA-01_1254x559_acf_cropped.jpg)
+<div><img src="http://www.itexchangeweb.com/blog/wp-content/uploads/2015/08/QC-vs-QA-01_1254x559_acf_cropped.jpg" ></div>
 ### What is quality and what does it mean to you?
 The meaning on quality differs from person to person. The exact definition is a very hard one to say.
 >_“Quality is an unusually slippery concept, easy to visualize and yet exasperatingly difficult to define “ (David Garvin, 1988)_
