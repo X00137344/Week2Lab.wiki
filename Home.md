@@ -30,10 +30,14 @@ For software to be considered quality, it needs to be:
 * Portability
 
 ## Chapter 2: Manage the software defect process <a id="chapter-2"></a>
-<img src="https://maheshm23.files.wordpress.com/2013/04/defect-management-process.jpg" align="right">
-
 When creating any software, bugs and problems will be found no matter how good of a programmer you are. The process of fixing them is one that is important. It is important because it need to be fixed efficiently and quickly. 
+![](https://maheshm23.files.wordpress.com/2013/04/defect-management-process.jpg)
 ## Chapter 3: Devise and implement unit tests <a id="chapter-3"></a>
+<img src="http://www.vitoshacademy.com/wp-content/uploads/2016/05/UnitTests.jpg" height="200px" align="left">.
+<p style="align:right">These tests seem to be the best, but I know nothing about them. I'm just some random guy talking about something I don't know about. I hope you can belive me in what I am talking about because I'm totally bluffing. </p>
+
+<br>
+
 ## Chapter 4: Develop appropriate functional tests <a id="chapter-4"></a>
 ## Chapter 5: Utilize tools to automate the source code management process <a id="chapter-5"></a>
 ## Chapter 6: Develop software scalability testing model <a id="chapter-6"></a>
