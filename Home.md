@@ -10,9 +10,10 @@
 ___
 
 ## Chapter 1: Articulate the concept of quality in software <a id="chapter-1"></a>
-<h3>What is quality and what does it mean to you?</h3>
+#### What is quality and what does it mean to you?
+
 <img src="http://www.itexchangeweb.com/blog/wp-content/uploads/2015/08/QC-vs-QA-01_1254x559_acf_cropped.jpg" width="350px" align="right">
-<p>The meaning on quality differs from person to person. The exact definition is a very hard one to say. Although it is hard to put an exact definition on what quality means, there is an official meaning: </p>
+The meaning on quality differs from person to person. The exact definition is a very hard one to say. Although it is hard to put an exact definition on what quality means, there is an official meaning:
 
 >_"Quality is the totality of features and characteristics of
 a product or service that bear on its ability to satisfy
@@ -29,6 +30,9 @@ For software to be considered quality, it needs to be:
 * Portability
 
 ## Chapter 2: Manage the software defect process <a id="chapter-2"></a>
+<img src="https://maheshm23.files.wordpress.com/2013/04/defect-management-process.jpg" align="right">
+
+When creating any software, bugs and problems will be found no matter how good of a programmer you are. The process of fixing them is one that is important. It is important because it need to be fixed efficiently and quickly. 
 ## Chapter 3: Devise and implement unit tests <a id="chapter-3"></a>
 ## Chapter 4: Develop appropriate functional tests <a id="chapter-4"></a>
 ## Chapter 5: Utilize tools to automate the source code management process <a id="chapter-5"></a>
