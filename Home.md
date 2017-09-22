@@ -1,12 +1,12 @@
 # Welcome to the Week2Lab wiki!
 ## Table of Contents
-* [Chapter 1: Articulate the concept of quality in software](#chapter-1)
-* [Chapter 2: Manage the software defect process](#chapter-2)
-* [Chapter 3: Devise and implement unit tests](#chapter-3)
-* [Chapter 4: Develop appropriate functional tests](#chapter-4)
-* [Chapter 5: Utilize tools to automate the source code management process](#chapter-5)
-* [Chapter 6: Develop software scalability testing model](#chapter-6)
-* [Chapter 7: Implement project management methods](#chapter-7)
+1. [Chapter 1: Articulate the concept of quality in software](#chapter-1)
+1. [Chapter 2: Manage the software defect process](#chapter-2)
+1. [Chapter 3: Devise and implement unit tests](#chapter-3)
+1. [Chapter 4: Develop appropriate functional tests](#chapter-4)
+1. [Chapter 5: Utilize tools to automate the source code management process](#chapter-5)
+1. [Chapter 6: Develop software scalability testing model](#chapter-6)
+1. [Chapter 7: Implement project management methods](#chapter-7)
 ___
 
 ## Chapter 1: Articulate the concept of quality in software <a id="chapter-1"></a>
@@ -36,6 +36,9 @@ When creating any software, bugs and problems will be found no matter how good o
 <img src="http://www.vitoshacademy.com/wp-content/uploads/2016/05/UnitTests.jpg" height="200px" align="left">.
 <p style="align:right">These tests seem to be the best, but I know nothing about them. I'm just some random guy talking about something I don't know about. I hope you can belive me in what I am talking about because I'm totally bluffing. </p>
 
+<br>
+<br>
+<br>
 <br>
 
 ## Chapter 4: Develop appropriate functional tests <a id="chapter-4"></a>
