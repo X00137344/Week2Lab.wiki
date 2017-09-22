@@ -9,14 +9,14 @@
 * [Chapter 7: Implement project management methods](#chapter-7)
 ___
 
-### Chapter 1: Articulate the concept of quality in software <a id="chapter-1"></a>
+## Chapter 1: Articulate the concept of quality in software <a id="chapter-1"></a>
 ![](http://www.itexchangeweb.com/blog/wp-content/uploads/2015/08/QC-vs-QA-01_1254x559_acf_cropped.jpg)
-##What is quality and what does it mean to you?
+## What is quality and what does it mean to you?
 >“Quality is an unusually slippery concept, easy to visualize and yet exasperatingly difficult to define “ (David Garvin, 1988)
 
-### Chapter 2: Manage the software defect process <a id="chapter-2"></a>
-### Chapter 3: Devise and implement unit tests <a id="chapter-3"></a>
-### Chapter 4: Develop appropriate functional tests <a id="chapter-4"></a>
-### Chapter 5: Utilize tools to automate the source code management process <a id="chapter-5"></a>
-### Chapter 6: Develop software scalability testing model <a id="chapter-6"></a>
-### Chapter 7: Implement project management methods <a id="chapter-7"></a>
+## Chapter 2: Manage the software defect process <a id="chapter-2"></a>
+## Chapter 3: Devise and implement unit tests <a id="chapter-3"></a>
+## Chapter 4: Develop appropriate functional tests <a id="chapter-4"></a>
+## Chapter 5: Utilize tools to automate the source code management process <a id="chapter-5"></a>
+## Chapter 6: Develop software scalability testing model <a id="chapter-6"></a>
+## Chapter 7: Implement project management methods <a id="chapter-7"></a>
